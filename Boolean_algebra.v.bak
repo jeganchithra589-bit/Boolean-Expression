@@ -1,0 +1,21 @@
+module Boolean_algebra(
+    input A, B, C, D,
+    input w, x, y, z,
+    output F1, F2
+);
+
+    
+    assign F1 = (~A & ~B & ~C & ~D) |
+                (A & ~C & ~D) |
+                (~B & C & ~D) |
+                (~A & B & C & D) |
+                (B & ~C & D);
+
+    
+    assign F2 = (x & ~y & z) |
+                (~x & ~y & z) |
+                (~w & x & y) |
+                (w & x & ~y) |
+                (w & x & y);
+
+endmodule
